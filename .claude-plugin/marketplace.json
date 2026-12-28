@@ -1,0 +1,14 @@
+{
+  "name": "prgo",
+  "description": "One GitHub issue in, one reviewed and browser-tested draft pull request out, built in a cloud session while you do something else.",
+  "owner": {
+    "name": "Mattia Razzini"
+  },
+  "plugins": [
+    {
+      "name": "prgo",
+      "source": "./",
+      "description": "One GitHub issue in, one reviewed and browser-tested draft pull request out, built in a cloud session while you do something else."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "prgo",
+  "version": "0.1.0",
+  "description": "One GitHub issue in, one reviewed and browser-tested draft pull request out, built in a cloud session while you do something else.",
+  "author": {
+    "name": "Mattia Razzini"
+  },
+  "license": "MIT",
+  "keywords": [
+    "issue",
+    "pull-request",
+    "workflow",
+    "cloud",
+    "review",
+    "browser-testing",
+    "unattended"
+  ]
+}
