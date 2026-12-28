@@ -1,6 +1,6 @@
 # Prgo
 
-**PR, go.** Say it "prego": what you hear in Italy when your plate lands on the table.
+**PR, go.** Pronounce it "prego": what you hear in my homecountry when your plate lands on the table.
 
 One GitHub issue in, one tested draft pull request out, built in the cloud while your computer is off.
 
